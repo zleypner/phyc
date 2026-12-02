@@ -60,7 +60,7 @@ export default function EnmanuelLiLayout({
       <PersonSchema
         name="MSc. Enmanuel Li Torres"
         jobTitle="Fisioterapeuta Director"
-        description="Fisioterapeuta líder en Costa Rica con más de 14 años de experiencia. Especialista en ondas de choque, Magnetolith EMTT, rehabilitación deportiva y fisioterapia geriátrica. Ponente internacional del ISMST (International Society for Medical Shockwave Treatment) y referente de STORZ MEDICAL para Latinoamérica."
+        description="Fisioterapeuta líder en Costa Rica con más de 15 años de experiencia. Especialista en ondas de choque, Magnetolith EMTT, rehabilitación deportiva y fisioterapia geriátrica. Ponente internacional del ISMST (International Society for Medical Shockwave Treatment) y referente de STORZ MEDICAL para Latinoamérica."
         image="https://physicalcarefisioterapia.com/images/emma-personalbrand/collombia/emma-colombia-1.webp"
         url="https://physicalcarefisioterapia.com/enmanuel-li"
         email="gerencia@physicalcarefisioterapia.com"

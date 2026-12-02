@@ -48,7 +48,7 @@ function PersonalBrandHero() {
   const credentials = [
     { label: 'STORZ MEDICAL Latam', highlight: true },
     { label: 'Ponente Internacional ISMST', highlight: true },
-    { label: '+14 años de experiencia clínica', highlight: false },
+    { label: '+15 años de experiencia clínica', highlight: false },
     { label: 'Máster en Rehabilitación Deportiva', highlight: false },
   ];
 
@@ -301,7 +301,7 @@ function IntroductionSection() {
             El fisioterapeuta que entrena a otros fisioterapeutas
           </h2>
           <p className="text-[17px] sm:text-[18px] md:text-[19px] text-[#334155] leading-[1.8] mb-4">
-            Fisioterapeuta colegiado <span className="font-semibold text-[#1E88A8]">TF-277</span> con más de 14 años de experiencia clínica. Como <span className="font-semibold text-[#1E88A8]">Key Opinion Leader de STORZ MEDICAL</span>, capacita profesionales de salud en Costa Rica, Colombia, Panamá y toda Latinoamérica.
+            Fisioterapeuta colegiado <span className="font-semibold text-[#1E88A8]">TF-277</span> con más de 15 años de experiencia clínica. Como <span className="font-semibold text-[#1E88A8]">Key Opinion Leader de STORZ MEDICAL</span>, capacita profesionales de salud en Costa Rica, Colombia, Panamá y toda Latinoamérica.
           </p>
           <p className="text-[16px] sm:text-[17px] text-[#475569] leading-[1.8]">
             Ponente invitado en congresos internacionales de la ISMST, comparte su expertise en ondas de choque focales, radiales y terapia EMTT con la comunidad científica global. Cuando otros profesionales buscan dominar estas tecnologías, recurren a él.
@@ -882,7 +882,7 @@ function EducationSection() {
   ];
 
   const stats = [
-    { value: '+14', label: 'años de experiencia profesional' },
+    { value: '+15', label: 'años de experiencia profesional' },
     { value: '+10', label: 'años con ondas de choque' },
   ];
 
