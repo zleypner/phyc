@@ -17,6 +17,7 @@ const WhatsAppIcon = ({ size = 24, className = '' }: { size?: number; className?
 const navItems = [
   { href: '/', label: 'Inicio' },
   { href: '/servicios-especializados', label: 'Servicios' },
+  { href: '/lesiones-y-condiciones', label: 'Lesiones' },
   { href: '/tecnologia-de-rehabilitacion', label: 'Tecnología' },
   { href: '/tienda', label: 'Tienda' },
   { href: '/testimonios', label: 'Testimonios' },

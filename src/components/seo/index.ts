@@ -30,3 +30,7 @@ export { default as PersonSchema } from './PersonSchema';
 
 // Service schema for medical services
 export { default as ServiceSchema } from './ServiceSchema';
+
+// Medical Condition schema for injuries and conditions treated
+export { default as MedicalConditionSchema } from './MedicalConditionSchema';
+export type { MedicalCondition } from './MedicalConditionSchema';

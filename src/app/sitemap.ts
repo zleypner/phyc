@@ -73,6 +73,69 @@ export default function sitemap(): MetadataRoute.Sitemap {
         `${baseUrl}/images/emma-personalbrand/collombia/emma-colombia-2.webp`,
       ],
     },
+    // Injuries and conditions page - HIGH priority for SEO/AEO
+    {
+      url: `${baseUrl}/lesiones-y-condiciones`,
+      lastModified,
+      changeFrequency: 'weekly',
+      priority: 0.95,
+      images: [`${baseUrl}/og-image.jpg`],
+    },
+    // Condition anchors - for comprehensive medical condition indexing
+    {
+      url: `${baseUrl}/lesiones-y-condiciones#fascitis-plantar`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/lesiones-y-condiciones#tendinitis-aquiles`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/lesiones-y-condiciones#dolor-lumbar`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/lesiones-y-condiciones#hernia-discal`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/lesiones-y-condiciones#ciatica`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/lesiones-y-condiciones#epicondilitis`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/lesiones-y-condiciones#artritis`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/lesiones-y-condiciones#caidas-adultos-mayores`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
+    {
+      url: `${baseUrl}/lesiones-y-condiciones#rehabilitacion-post-cirugia-rodilla`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.8,
+    },
     // Blog articles
     {
       url: `${baseUrl}/blog/physical-care-argentina-capacitacion-instituciones-deportivas`,
