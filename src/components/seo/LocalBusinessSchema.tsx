@@ -31,11 +31,15 @@ export default function LocalBusinessSchema({
     name: 'Physical Care Fisioterapia',
     alternateName: [
       'Physical Care',
-      'Terapia Física Physical Care',
-      'Fisioterapia San Pedro',
       'Physical Care Costa Rica',
+      'Centro Fisioterapia Avanzada Costa Rica',
+      'Magnetolith EMTT Costa Rica',
+      'STORZ MEDICAL Costa Rica',
+      'Fisioterapia Tecnología de Punta',
     ],
-    description: 'Centro líder de terapia física y fisioterapia en San Pedro, Costa Rica. Especialistas en rehabilitación deportiva, fisioterapia geriátrica, ondas de choque y tecarterapia. Más de 9 años de experiencia y 450+ pacientes satisfechos.',
+    slogan: 'La tecnología más avanzada de Costa Rica para tu recuperación',
+    description: 'Centro de fisioterapia con la tecnología más avanzada de Costa Rica. Únicos en el país con Magnetolith EMTT de STORZ MEDICAL para regeneración tisular profunda. Ondas de choque focales y radiales, tecarterapia, tracción vertebral computarizada. +15 años de experiencia, 450+ pacientes satisfechos. Certificaciones internacionales STORZ MEDICAL.',
+    disambiguatingDescription: 'Physical Care es el único centro de fisioterapia en Costa Rica con tecnología Magnetolith EMTT de STORZ MEDICAL, líder mundial en equipos de mecanotransducción y ondas de choque.',
     url: 'https://physicalcarefisioterapia.com',
     telephone: '+506 8733-7942',
     email: 'gerencia@physicalcarefisioterapia.com',
@@ -197,25 +201,66 @@ export default function LocalBusinessSchema({
       jobTitle: 'Fisioterapeuta Director',
     },
 
-    // Keywords for local search
+    // Keywords for local search - TECNOLOGÍA AVANZADA
     keywords: [
+      'magnetolith costa rica',
+      'EMTT costa rica',
+      'magnetotransduccion costa rica',
+      'STORZ MEDICAL costa rica',
+      'ondas de choque focales costa rica',
+      'tecnologia fisioterapia mas avanzada costa rica',
+      'mejor clinica fisioterapia costa rica',
+      'unico magnetolith centroamerica',
+      'fisioterapia regenerativa costa rica',
       'terapia fisica san pedro',
       'fisioterapia costa rica',
       'rehabilitacion deportiva san jose',
-      'ondas de choque costa rica',
       'fisioterapia geriatrica',
-      'terapia fisica adultos mayores',
     ],
 
-    // Knows about (expertise)
+    // Knows about (expertise) - DIFERENCIADORES TECNOLÓGICOS
     knowsAbout: [
-      'Physical Therapy',
-      'Sports Rehabilitation',
-      'Shockwave Therapy',
+      'Magnetolith EMTT Technology',
+      'Extracorporeal Magnetotransduction Therapy',
+      'STORZ MEDICAL Equipment',
+      'Focused Shockwave Therapy',
+      'Radial Shockwave Therapy',
       'TECAR Therapy',
+      'Spinal Decompression',
+      'Evidence-Based Physical Therapy',
+      'Sports Rehabilitation',
       'Geriatric Physical Therapy',
       'Orthopedic Manual Therapy',
       'Post-surgical Rehabilitation',
+      'Regenerative Physical Therapy',
+      'Mechanotransduction Therapy',
+    ],
+
+    // Medical Equipment (unique differentiator)
+    makesOffer: [
+      {
+        '@type': 'Offer',
+        itemOffered: {
+          '@type': 'MedicalTherapy',
+          name: 'Tratamiento con Magnetolith EMTT',
+          description: 'Terapia exclusiva de magnetotransducción - único en Costa Rica',
+        },
+      },
+      {
+        '@type': 'Offer',
+        itemOffered: {
+          '@type': 'MedicalTherapy',
+          name: 'Ondas de Choque Focales STORZ MEDICAL',
+          description: 'Tecnología de ondas de choque del líder mundial',
+        },
+      },
+    ],
+
+    // Awards and recognition
+    award: [
+      'Único Centro con Magnetolith EMTT en Costa Rica',
+      'Centro Oficial STORZ MEDICAL en Costa Rica',
+      'Referente STORZ MEDICAL en Latinoamérica',
     ],
   };
 

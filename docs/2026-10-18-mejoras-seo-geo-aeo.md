@@ -267,4 +267,152 @@ Para validar los schemas implementados:
 
 ---
 
-*Documento generado el 18 de octubre de 2026*
+## 11. Mejoras SEO/AEO - 6 de Diciembre 2026
+
+### Nueva Página: Lesiones y Condiciones (`/lesiones-y-condiciones`)
+
+Se creó una página completa dedicada a lesiones y condiciones médicas tratadas, optimizada para SEO, GEO y AEO.
+
+#### 11.1 Contenido de la Página
+
+**18 condiciones médicas documentadas:**
+- Fascitis Plantar
+- Tendinitis de Aquiles
+- Epicondilitis (Codo de Tenista)
+- Dolor Lumbar (Lumbalgia)
+- Dolor Cervical (Cervicalgia)
+- Lesión del Manguito Rotador
+- Condromalacia Rotuliana
+- Esguince de Tobillo
+- Artritis y Artrosis
+- Fibromialgia
+- Síndrome del Túnel Carpiano
+- Hernia Discal
+- Prevención de Caídas en Adultos Mayores
+- Osteoporosis
+- Rehabilitación Post Cirugía de Rodilla
+- Rehabilitación Post Cirugía de Cadera
+- Ciática
+- Bursitis
+
+**Cada condición incluye:**
+- Descripción detallada
+- Síntomas principales
+- Causas comunes
+- Tratamientos específicos de Physical Care
+- Tips de prevención
+- Nombres alternativos (español e inglés)
+
+#### 11.2 Componentes SEO Creados
+
+**MedicalConditionSchema.tsx:**
+- Schema ItemList con todas las condiciones
+- Schema MedicalCondition para cada lesión
+- Schema Speakable para voice search
+- Schema MedicalOrganization con procedimientos
+
+#### 11.3 FAQs AEO (12 preguntas)
+
+Preguntas optimizadas para IAs:
+1. ¿Cuáles son las lesiones más comunes que trata la fisioterapia?
+2. ¿Cómo sé si necesito fisioterapia para mi lesión?
+3. ¿Qué tratamientos ofrece Physical Care para lesiones deportivas?
+4. ¿Cuánto tiempo toma recuperarse de una lesión con fisioterapia?
+5. ¿Qué es la fascitis plantar y cómo se trata?
+6. ¿Qué tipo de fisioterapia necesitan los adultos mayores?
+7. ¿Cuándo necesito rehabilitación después de una cirugía?
+8. ¿Las ondas de choque son efectivas para lesiones crónicas?
+9. ¿Qué es el dolor lumbar crónico y cómo se maneja?
+10. ¿Physical Care puede ayudarme con mi hernia discal?
+11. ¿Cuál es la diferencia entre tendinitis y tendinopatía?
+12. ¿Cómo prevenir lesiones deportivas comunes?
+
+#### 11.4 Keywords Expandidos en Layout
+
+**+25 nuevos keywords de lesiones:**
+- fascitis plantar tratamiento/costa rica
+- tendinitis tratamiento
+- tendinitis aquiles fisioterapia
+- hernia discal tratamiento sin cirugia
+- ciatica tratamiento
+- epicondilitis tratamiento
+- codo de tenista fisioterapia
+- esguince de tobillo rehabilitacion
+- condromalacia rotuliana tratamiento
+- lesion manguito rotador
+- bursitis tratamiento
+- fibromialgia fisioterapia
+- tunel carpiano tratamiento
+- rehabilitacion cirugia rodilla/cadera
+- plantar fasciitis treatment costa rica
+- back pain physical therapy
+- herniated disc treatment
+
+#### 11.5 Schema healthCondition en Layout
+
+Se agregó al MedicalClinic schema principal:
+```json
+"healthCondition": [
+  { "@type": "MedicalCondition", "name": "Fascitis Plantar" },
+  { "@type": "MedicalCondition", "name": "Tendinitis de Aquiles" },
+  { "@type": "MedicalCondition", "name": "Dolor Lumbar" },
+  // ... 15 condiciones totales
+]
+```
+
+#### 11.6 Sitemap Actualizado
+
+**Nueva URL principal:**
+- `/lesiones-y-condiciones` (prioridad 0.95)
+
+**9 anclas de condiciones:**
+- `#fascitis-plantar`
+- `#tendinitis-aquiles`
+- `#dolor-lumbar`
+- `#hernia-discal`
+- `#ciatica`
+- `#epicondilitis`
+- `#artritis`
+- `#caidas-adultos-mayores`
+- `#rehabilitacion-post-cirugia-rodilla`
+
+#### 11.7 Navegación
+
+Se agregó link "Lesiones" al Header principal entre "Servicios" y "Tecnología".
+
+#### 11.8 Archivos Creados/Modificados
+
+**Creados:**
+```
+src/app/lesiones-y-condiciones/page.tsx
+src/components/pages/LesionesCondicionesPage.tsx
+src/components/seo/MedicalConditionSchema.tsx
+```
+
+**Modificados:**
+```
+src/app/layout.tsx (keywords + healthCondition schema)
+src/app/sitemap.ts (nueva página + anclas)
+src/components/layout/Header.tsx (nuevo link)
+src/components/seo/index.ts (export MedicalConditionSchema)
+```
+
+#### 11.9 Impacto Esperado
+
+**SEO:**
+- Posicionamiento para búsquedas de lesiones específicas
+- Rich snippets con FAQs de condiciones médicas
+- Internal linking a servicios relacionados
+
+**AEO:**
+- Contenido citeable por ChatGPT, Perplexity, Gemini
+- Respuestas estructuradas para "¿Qué es fascitis plantar?"
+- Voice search optimization con Speakable
+
+**GEO:**
+- Búsquedas locales: "tratamiento fascitis plantar Costa Rica"
+- Conexión con página de contacto y ubicación
+
+---
+
+*Actualizado el 6 de diciembre de 2026*

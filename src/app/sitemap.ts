@@ -26,13 +26,52 @@ export default function sitemap(): MetadataRoute.Sitemap {
       priority: 0.95,
       images: [`${baseUrl}/og-image.jpg`],
     },
-    // Technology page
+    // Technology page - HIGH PRIORITY (key differentiator)
     {
       url: `${baseUrl}/tecnologia-de-rehabilitacion`,
       lastModified,
+      changeFrequency: 'weekly',
+      priority: 1, // Maximum priority - unique technology positioning
+      images: [
+        `${baseUrl}/images/technology/magnetolin.webp`,
+        `${baseUrl}/images/technology/ondas_choque_focales1.webp`,
+        `${baseUrl}/images/technology/ondas_choque_focales2.webp`,
+        `${baseUrl}/images/technology/camilla.webp`,
+      ],
+    },
+    // Technology anchors - for specific technology indexing
+    {
+      url: `${baseUrl}/tecnologia-de-rehabilitacion#magnetolith-emtt`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.95,
+      images: [`${baseUrl}/images/technology/magnetolin.webp`],
+    },
+    {
+      url: `${baseUrl}/tecnologia-de-rehabilitacion#ondas-de-choque-focales`,
+      lastModified,
       changeFrequency: 'monthly',
       priority: 0.9,
-      images: [`${baseUrl}/og-image.jpg`],
+      images: [`${baseUrl}/images/technology/ondas_choque_focales1.webp`],
+    },
+    {
+      url: `${baseUrl}/tecnologia-de-rehabilitacion#ondas-de-choque-radiales`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.9,
+    },
+    {
+      url: `${baseUrl}/tecnologia-de-rehabilitacion#tecarterapia`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+    },
+    {
+      url: `${baseUrl}/tecnologia-de-rehabilitacion#traccion-vertebral`,
+      lastModified,
+      changeFrequency: 'monthly',
+      priority: 0.85,
+      images: [`${baseUrl}/images/technology/camilla.webp`],
     },
     // Store/Shop page
     {

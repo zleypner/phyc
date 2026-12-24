@@ -1,6 +1,13 @@
 import type { Metadata } from 'next';
 import ServiciosEspecializadosPage from '@/components/pages/ServiciosEspecializadosPage';
-import { BreadcrumbSchema, FAQSchema, HowToSchema } from '@/components/seo';
+import {
+  BreadcrumbSchema,
+  FAQSchema,
+  HowToSchema,
+  ServiceOfferSchema,
+  MedicalProcedureSchema,
+  SpeakableSchema,
+} from '@/components/seo';
 
 const breadcrumbItems = [
   { name: 'Inicio', url: 'https://physicalcarefisioterapia.com' },
@@ -102,15 +109,25 @@ const servicesSchema = {
 };
 
 export const metadata: Metadata = {
-  title: 'Servicios de Terapia Física y Fisioterapia para Adultos Mayores | Physical Care Costa Rica',
+  title: 'Servicios de Fisioterapia con Tecnología Avanzada | Magnetolith, Ondas de Choque STORZ MEDICAL | Physical Care Costa Rica',
   description:
-    'Servicios especializados de terapia física en Costa Rica: atención especializada para adultos mayores, prevención de caídas, rehabilitación geriátrica, ondas de choque, rehabilitación deportiva y tecarterapia. Fisioterapeutas certificados en San Pedro con experiencia en tercera edad.',
+    'Servicios de fisioterapia con tecnología más avanzada de Costa Rica. Únicos con Magnetolith EMTT, ondas de choque focales/radiales STORZ MEDICAL, tecarterapia. Adultos mayores, rehabilitación deportiva, dolor crónico. +15 años experiencia, San Pedro.',
   keywords: [
+    // TECNOLOGÍA AVANZADA - DIFERENCIADORES
+    'magnetolith costa rica',
+    'EMTT costa rica',
+    'ondas de choque STORZ MEDICAL',
+    'ondas de choque focales costa rica',
+    'ondas de choque radiales costa rica',
+    'tecnologia fisioterapia avanzada',
+    'fisioterapia tecnologia de punta',
+    'mejor tecnologia fisioterapia costa rica',
     // Primary service keywords
     'servicios de terapia fisica',
     'terapia fisica costa rica',
     'fisioterapia especializada',
     'tratamientos de fisioterapia',
+    'paquetes fisioterapia costa rica',
     // Adultos mayores / Geriatric keywords (priority)
     'terapia fisica adultos mayores',
     'fisioterapia adultos mayores',
@@ -224,6 +241,7 @@ const howToBookAppointment = {
 export default function Page() {
   return (
     <>
+      {/* SEO Schemas */}
       <BreadcrumbSchema items={breadcrumbItems} />
       <script
         type="application/ld+json"
@@ -236,6 +254,16 @@ export default function Page() {
         steps={howToBookAppointment.steps}
         totalTime={howToBookAppointment.totalTime}
         id="booking-howto-schema"
+      />
+      {/* Advanced Technology Schemas */}
+      <ServiceOfferSchema />
+      <MedicalProcedureSchema />
+      <SpeakableSchema
+        url="https://physicalcarefisioterapia.com/servicios-especializados"
+        name="Servicios de Fisioterapia con Tecnología Avanzada - Physical Care Costa Rica"
+        description="Servicios de fisioterapia con la tecnología más avanzada de Costa Rica. Únicos con Magnetolith EMTT de STORZ MEDICAL, ondas de choque focales y radiales, tecarterapia."
+        cssSelector={['h1', 'h2', '.service-description', '.technology-info']}
+        contentType="MedicalWebPage"
       />
       <ServiciosEspecializadosPage />
     </>

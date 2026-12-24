@@ -2,7 +2,12 @@ import type { Metadata } from "next";
 import { Lora, Raleway } from "next/font/google";
 import Script from "next/script";
 import { Chatbot } from "@/components/chatbot";
-import { WebsiteSchema, LocalBusinessSchema } from "@/components/seo";
+import {
+  WebsiteSchema,
+  LocalBusinessSchema,
+  MedicalDeviceSchema,
+  ExclusivitySchema,
+} from "@/components/seo";
 import "./globals.css";
 
 // Google Analytics 4 Measurement ID
@@ -28,12 +33,28 @@ const raleway = Raleway({
 export const metadata: Metadata = {
   metadataBase: new URL('https://physicalcarefisioterapia.com'),
   title: {
-    default: 'Terapia Física en Costa Rica | Physical Care Fisioterapia San Pedro',
-    template: '%s | Physical Care Fisioterapia',
+    default: 'Fisioterapia Avanzada Costa Rica | Magnetolith EMTT & Ondas de Choque STORZ MEDICAL | Physical Care',
+    template: '%s | Physical Care Fisioterapia Costa Rica',
   },
   description:
-    'Centro de terapia física y fisioterapia en San Pedro, Costa Rica. Especialistas en rehabilitación deportiva, ondas de choque, tecarterapia y tratamiento del dolor. +9 años de experiencia. Agenda tu cita hoy.',
+    'Centro de fisioterapia con tecnología más avanzada de Costa Rica. Únicos con Magnetolith EMTT y ondas de choque focales STORZ MEDICAL. Resultados en menos sesiones. +15 años experiencia, 450+ pacientes. San Pedro, San José.',
   keywords: [
+    // TECNOLOGÍA AVANZADA - DIFERENCIADORES ÚNICOS (AEO/GEO priority)
+    'magnetolith costa rica',
+    'magnetolith EMTT costa rica',
+    'EMTT costa rica',
+    'magnetotransduccion costa rica',
+    'STORZ MEDICAL costa rica',
+    'ondas de choque focales costa rica',
+    'ondas de choque radiales costa rica',
+    'tecnologia fisioterapia mas avanzada costa rica',
+    'fisioterapia tecnologia de punta costa rica',
+    'centro fisioterapia mas moderno costa rica',
+    'mejor equipo fisioterapia costa rica',
+    'unico magnetolith costa rica',
+    'unico EMTT centroamerica',
+    'fisioterapia regenerativa costa rica',
+    'mecanotransduccion terapia costa rica',
     // Primary Spanish keywords (high priority)
     'terapia fisica',
     'terapia fisica costa rica',
@@ -43,6 +64,8 @@ export const metadata: Metadata = {
     'fisioterapia san jose',
     'fisioterapeuta costa rica',
     'clinica de fisioterapia',
+    'mejor fisioterapeuta costa rica',
+    'mejor clinica fisioterapia san jose',
     // Adultos mayores / Geriatric keywords (high priority)
     'terapia fisica adultos mayores',
     'fisioterapia adultos mayores',
@@ -175,9 +198,17 @@ export default function RootLayout({
     '@type': 'MedicalClinic',
     '@id': 'https://physicalcarefisioterapia.com/#clinic',
     name: 'Physical Care Fisioterapia',
-    alternateName: ['Terapia Física Physical Care', 'Fisioterapia Physical Care', 'Physical Care Costa Rica'],
+    alternateName: [
+      'Physical Care Costa Rica',
+      'Centro de Fisioterapia Avanzada Costa Rica',
+      'Magnetolith EMTT Costa Rica',
+      'STORZ MEDICAL Costa Rica',
+      'Fisioterapia Tecnología de Punta Costa Rica',
+    ],
+    slogan: 'La tecnología más avanzada de Costa Rica para tu recuperación',
     description:
-      'Centro líder de terapia física y fisioterapia en Costa Rica. Especialistas en rehabilitación deportiva, ondas de choque, tecarterapia y tratamientos basados en evidencia.',
+      'Centro de fisioterapia con la tecnología más avanzada de Costa Rica. Únicos en el país con Magnetolith EMTT de STORZ MEDICAL para regeneración tisular profunda. Ondas de choque focales y radiales, tecarterapia y tratamientos basados en evidencia científica. Resultados comprobados en menos sesiones.',
+    disambiguatingDescription: 'Physical Care es el único centro de fisioterapia en Costa Rica con tecnología Magnetolith EMTT de STORZ MEDICAL, líder mundial en equipos de ondas de choque y mecanotransducción.',
     url: 'https://physicalcarefisioterapia.com',
     telephone: '+50687337942',
     email: 'gerencia@physicalcarefisioterapia.com',
@@ -368,8 +399,10 @@ export default function RootLayout({
       <body className="min-h-screen bg-[#F4F7F8] text-[#111827] antialiased">
         {children}
         <Chatbot />
-        {/* SEO/GEO/AEO Schema Components */}
+        {/* SEO/GEO/AEO Schema Components - Global positioning */}
         <WebsiteSchema />
+        <MedicalDeviceSchema />
+        <ExclusivitySchema />
         <LocalBusinessSchema
           reviews={[
             {
