@@ -371,7 +371,7 @@ function ArticleContent() {
           Condiciones que tratamos con ondas de choque
         </h2>
         <p className="text-[#64748B] leading-relaxed mb-6">
-          Gracias a esta capacitación avanzada, en Physical Care Fisioterapia podemos tratar eficazmente una amplia gama de condiciones:
+          En Physical Care Fisioterapia tratamos eficazmente una amplia gama de condiciones con ondas de choque:
         </p>
         <ConditionsTreatedSection />
         <p className="text-[#64748B] leading-relaxed mt-6">
