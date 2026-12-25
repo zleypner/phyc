@@ -657,6 +657,8 @@ function InternationalAuthoritySection() {
             <div className="flex flex-wrap gap-2">
               <span className="px-3 py-1 rounded-full bg-white/10 text-white/80 text-[12px] font-medium">Costa Rica</span>
               <span className="px-3 py-1 rounded-full bg-white/10 text-white/80 text-[12px] font-medium">Colombia</span>
+              <span className="px-3 py-1 rounded-full bg-white/10 text-white/80 text-[12px] font-medium">Argentina</span>
+              <span className="px-3 py-1 rounded-full bg-white/10 text-white/80 text-[12px] font-medium">Chile</span>
               <span className="px-3 py-1 rounded-full bg-white/10 text-white/80 text-[12px] font-medium">Panamá</span>
             </div>
           </motion.div>
@@ -674,6 +676,20 @@ function InternationalExperienceSection() {
   const isInView = useInView(ref, { once: true, margin: '-100px' });
 
   const events = [
+    {
+      year: '2024',
+      title: 'Instructor Internacional STORZ MEDICAL',
+      location: 'Argentina',
+      description: 'Capacitador invitado por STORZ MEDICAL para impartir formación avanzada en ondas de choque focales y radiales',
+      badge: 'Instructor',
+    },
+    {
+      year: '2024',
+      title: 'Instructor Experto STORZ MEDICAL',
+      location: 'Chile',
+      description: 'Instructor experto certificado impartiendo capacitación en ondas de choque a profesionales de salud',
+      badge: 'Instructor',
+    },
     {
       year: '2025',
       title: 'Congreso Mundial ISMST',
@@ -830,6 +846,147 @@ function ColombiaGallerySection() {
           {/* Grid of images - 3x2 */}
           <div className="grid grid-cols-2 md:grid-cols-3 gap-4 lg:gap-6">
             {colombiaImages.map((image, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                animate={isInView ? { opacity: 1, y: 0 } : {}}
+                transition={{ duration: 0.5, delay: 0.1 + index * 0.1, ease: [0.22, 1, 0.36, 1] }}
+                className="relative group overflow-hidden rounded-2xl aspect-square"
+              >
+                <Image
+                  src={image.src}
+                  alt={image.alt}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <div className="absolute bottom-0 left-0 right-0 p-4 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                  <p className="text-white text-[13px] sm:text-[14px] font-medium">{image.caption}</p>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// ============================================
+// ARGENTINA GALLERY SECTION
+// ============================================
+function ArgentinaGallerySection() {
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, margin: '-100px' });
+
+  const argentinaImages = [
+    {
+      src: '/images/emma-personalbrand/argentina/1.jpeg',
+      alt: 'Msc. Enmanuel Li Torres - Capacitación ondas de choque Argentina',
+      caption: 'Capacitación STORZ MEDICAL Argentina',
+    },
+    {
+      src: '/images/emma-personalbrand/argentina/2.jpeg',
+      alt: 'Msc. Enmanuel Li Torres - Instructor internacional en Argentina',
+      caption: 'Instructor Internacional STORZ MEDICAL',
+    },
+    {
+      src: '/images/emma-personalbrand/argentina/3.jpeg',
+      alt: 'Msc. Enmanuel Li Torres - Demostración clínica Argentina',
+      caption: 'Demostración Clínica Avanzada',
+    },
+  ];
+
+  return (
+    <section ref={ref} className="section-padding bg-white">
+      <div className="container">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+          className="section-header"
+        >
+          <span className="section-eyebrow flex items-center justify-center gap-2">
+            <MapPin className="w-4 h-4" />
+            Argentina
+          </span>
+          <h2>Capacitador Internacional en Argentina</h2>
+          <p className="section-subtitle">
+            Instructor invitado por STORZ MEDICAL para impartir capacitación avanzada en ondas de choque focales y radiales a profesionales de salud en Argentina.
+          </p>
+        </motion.div>
+
+        <div className="max-w-[900px] mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 lg:gap-6">
+            {argentinaImages.map((image, index) => (
+              <motion.div
+                key={index}
+                initial={{ opacity: 0, y: 20 }}
+                animate={isInView ? { opacity: 1, y: 0 } : {}}
+                transition={{ duration: 0.5, delay: 0.1 + index * 0.1, ease: [0.22, 1, 0.36, 1] }}
+                className="relative group overflow-hidden rounded-2xl aspect-square"
+              >
+                <Image
+                  src={image.src}
+                  alt={image.alt}
+                  fill
+                  className="object-cover transition-transform duration-500 group-hover:scale-105"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-black/60 via-transparent to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300" />
+                <div className="absolute bottom-0 left-0 right-0 p-4 translate-y-full group-hover:translate-y-0 transition-transform duration-300">
+                  <p className="text-white text-[13px] sm:text-[14px] font-medium">{image.caption}</p>
+                </div>
+              </motion.div>
+            ))}
+          </div>
+        </div>
+      </div>
+    </section>
+  );
+}
+
+// ============================================
+// CHILE GALLERY SECTION
+// ============================================
+function ChileGallerySection() {
+  const ref = useRef(null);
+  const isInView = useInView(ref, { once: true, margin: '-100px' });
+
+  const chileImages = [
+    {
+      src: '/images/emma-personalbrand/chile/chile-1.webp',
+      alt: 'Msc. Enmanuel Li Torres - Capacitación ondas de choque Chile',
+      caption: 'Capacitación STORZ MEDICAL Chile',
+    },
+    {
+      src: '/images/emma-personalbrand/chile/chile-2.webp',
+      alt: 'Msc. Enmanuel Li Torres - Instructor experto en Chile',
+      caption: 'Instructor Experto Internacional',
+    },
+  ];
+
+  return (
+    <section ref={ref} className="section-padding bg-[#F4F7F8]">
+      <div className="container">
+        <motion.div
+          initial={{ opacity: 0, y: 30 }}
+          animate={isInView ? { opacity: 1, y: 0 } : {}}
+          transition={{ duration: 0.6, ease: [0.22, 1, 0.36, 1] }}
+          className="section-header"
+        >
+          <span className="section-eyebrow flex items-center justify-center gap-2">
+            <MapPin className="w-4 h-4" />
+            Chile
+          </span>
+          <h2>Instructor Experto en Chile</h2>
+          <p className="section-subtitle">
+            Invitado como instructor experto certificado por STORZ MEDICAL para impartir capacitación avanzada en ondas de choque focales y radiales a profesionales de salud en Chile.
+          </p>
+        </motion.div>
+
+        <div className="max-w-[600px] mx-auto">
+          <div className="grid grid-cols-1 sm:grid-cols-2 gap-4 lg:gap-6">
+            {chileImages.map((image, index) => (
               <motion.div
                 key={index}
                 initial={{ opacity: 0, y: 20 }}
@@ -1212,6 +1369,8 @@ export default function EnmanuelLiPage() {
         <PersonalBrandHero />
         <IntroductionSection />
         <ColombiaGallerySection />
+        <ArgentinaGallerySection />
+        <ChileGallerySection />
         <GallerySection />
         <SpecializationSection />
         <TechnologySection />
