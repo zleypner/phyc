@@ -302,29 +302,29 @@ function ArticleContent() {
         </div>
       </div>
 
-      {/* Introduction */}
-      <section>
+      {/* Introduction - AEO optimized with data-speakable */}
+      <section id="introduccion">
         <h2 className="text-2xl sm:text-3xl font-bold text-[#0E3A4A] mb-6">
           De Costa Rica a Chile: compartiendo expertise de clase mundial
         </h2>
-        <p className="text-[#64748B] leading-relaxed mb-4 text-lg">
+        <p className="text-[#64748B] leading-relaxed mb-4 text-lg" data-speakable="true">
           Cuando STORZ MEDICAL, la empresa suiza líder mundial en tecnología de ondas de choque, necesita un instructor experto para capacitar profesionales en Latinoamérica, recurre al MSc. Enmanuel Li Torres. Su dominio de las técnicas de aplicación, conocimiento de dosimetría y experiencia clínica de más de 15 años lo posicionan como referente en la región.
         </p>
         <p className="text-[#64748B] leading-relaxed mb-4">
-          En esta ocasión, el director clínico de Physical Care Fisioterapia fue invitado a Chile para impartir un programa de capacitación avanzada en ondas de choque focales y radiales. Durante su visita, formó a profesionales de la salud chilenos en los protocolos más actualizados, técnicas de aplicación y abordaje de casos clínicos complejos.
+          En esta ocasión, el director clínico de <Link href="/" className="text-[#1E88A8] hover:underline font-medium">Physical Care Fisioterapia en San José, Costa Rica</Link> fue invitado a Chile para impartir un programa de capacitación avanzada en ondas de choque focales y radiales. Durante su visita, formó a profesionales de la salud chilenos en los protocolos más actualizados, técnicas de aplicación y abordaje de casos clínicos complejos.
         </p>
         <p className="text-[#64748B] leading-relaxed">
-          Esta invitación se suma a las capacitaciones que el MSc. Li Torres ha impartido en <Link href="/blog/physical-care-argentina-capacitacion-instituciones-deportivas" className="text-[#1E88A8] hover:underline font-medium">Argentina</Link> (River Plate, San Lorenzo, Comité Olímpico Argentino) y Colombia, consolidando su rol como instructor internacional de STORZ MEDICAL.
+          Esta invitación se suma a las capacitaciones que el MSc. Li Torres ha impartido en <Link href="/blog/physical-care-argentina-capacitacion-instituciones-deportivas" className="text-[#1E88A8] hover:underline font-medium">Argentina</Link> (River Plate, San Lorenzo, Comité Olímpico Argentino) y Colombia, consolidando su rol como instructor internacional de STORZ MEDICAL y referente en <Link href="/servicios-especializados" className="text-[#1E88A8] hover:underline font-medium">terapia física especializada</Link>.
         </p>
       </section>
 
-      {/* What are shockwaves section */}
-      <section className="mt-12">
+      {/* What are shockwaves section - AEO optimized for voice search */}
+      <section className="mt-12" id="que-son-ondas-de-choque">
         <h2 className="text-2xl sm:text-3xl font-bold text-[#0E3A4A] mb-6">
           ¿Qué son las ondas de choque y por qué son tan efectivas?
         </h2>
-        <p className="text-[#64748B] leading-relaxed mb-4">
-          Las ondas de choque son pulsos acústicos de alta energía que, al aplicarse sobre tejidos lesionados, generan múltiples efectos terapéuticos:
+        <p className="text-[#64748B] leading-relaxed mb-4" data-speakable="true">
+          Las ondas de choque son pulsos acústicos de alta energía que, al aplicarse sobre tejidos lesionados, generan múltiples efectos terapéuticos. Este tratamiento no invasivo es altamente efectivo para condiciones como <Link href="/lesiones-y-condiciones" className="text-[#1E88A8] hover:underline">fascitis plantar</Link>, tendinitis y dolor crónico:
         </p>
         <ul className="space-y-3 mb-6">
           <li className="flex items-start gap-3 text-[#64748B]">
@@ -345,7 +345,7 @@ function ArticleContent() {
           </li>
         </ul>
         <p className="text-[#64748B] leading-relaxed">
-          Existen dos tipos principales de ondas de choque: <strong>focales</strong> (que concentran la energía en un punto específico a mayor profundidad) y <strong>radiales</strong> (que dispersan la energía en un área más amplia y superficial). En Physical Care utilizamos ambas modalidades según las necesidades de cada paciente.
+          Existen dos tipos principales de ondas de choque: <strong>focales</strong> (que concentran la energía en un punto específico a mayor profundidad) y <strong>radiales</strong> (que dispersan la energía en un área más amplia y superficial). En <Link href="/tecnologia-de-rehabilitacion" className="text-[#1E88A8] hover:underline font-medium">Physical Care</Link> utilizamos ambas modalidades junto con <Link href="/tecnologia-de-rehabilitacion" className="text-[#1E88A8] hover:underline font-medium">tecnología Magnetolith EMTT</Link> según las necesidades de cada paciente.
         </p>
       </section>
 

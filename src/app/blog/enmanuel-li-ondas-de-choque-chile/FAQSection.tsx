@@ -45,6 +45,21 @@ const faqData = [
     answer:
       'Physical Care Fisioterapia cuenta con el único equipo Magnetolith EMTT de STORZ MEDICAL en Costa Rica, además de equipos de ondas de choque focales y radiales de la misma marca. El MSc. Enmanuel Li Torres es instructor certificado por STORZ MEDICAL y ha impartido capacitaciones internacionales en Argentina, Colombia y Chile.',
   },
+  {
+    question: '¿Las ondas de choque sirven para fascitis plantar?',
+    answer:
+      'Sí, las ondas de choque son uno de los tratamientos más efectivos para la fascitis plantar. Estudios clínicos muestran tasas de éxito superiores al 85%. El tratamiento estimula la regeneración del tejido fascial, reduce la inflamación crónica y alivia el dolor. En Physical Care utilizamos ondas de choque radiales combinadas con focales para obtener los mejores resultados.',
+  },
+  {
+    question: '¿Cuánto cuesta el tratamiento con ondas de choque en Costa Rica?',
+    answer:
+      'El costo del tratamiento varía según la condición y el número de sesiones necesarias. En Physical Care realizamos una evaluación inicial donde determinamos el plan de tratamiento personalizado y te informamos sobre la inversión. Contáctanos al +506 8733-7942 para agendar tu evaluación.',
+  },
+  {
+    question: '¿Dónde queda Physical Care Fisioterapia?',
+    answer:
+      'Physical Care Fisioterapia está ubicada en San Pedro de Montes de Oca, San José, Costa Rica. Estamos a 150 metros norte de Perimercados Vargas Araya. Contamos con parqueo disponible. Nuestro horario es de lunes a viernes de 10:00 a 20:00 y sábados de 8:00 a 13:00.',
+  },
 ];
 
 function FAQItem({
