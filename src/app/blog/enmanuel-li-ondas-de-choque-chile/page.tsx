@@ -17,6 +17,7 @@ import Header from '@/components/layout/Header';
 import Footer from '@/components/layout/Footer';
 
 // Dynamic imports for interactive components (reduces initial bundle)
+const WhatsAppCTAButton = dynamic(() => import('./WhatsAppCTAButton'));
 const ImageGallery = dynamic(() => import('./ImageGallery'), {
   loading: () => <div className="my-12 h-64 bg-gray-100 rounded-2xl animate-pulse" />,
 });
@@ -425,15 +426,12 @@ function ArticleContent() {
           <p className="text-[#64748B] mb-6">
             Conversemos sobre tu condición y determinemos si las ondas de choque son el tratamiento adecuado para ti. La evaluación incluye un análisis completo de tu historial, pruebas funcionales y recomendaciones personalizadas.
           </p>
-          <a
+          <WhatsAppCTAButton
             href="https://wa.me/50687337942?text=Hola!%20Quiero%20consultar%20sobre%20tratamiento%20con%20ondas%20de%20choque.%20Lei%20el%20articulo%20sobre%20la%20capacitacion%20en%20Chile."
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group inline-flex items-center justify-center gap-2.5 h-14 px-8 bg-[#25D366] text-white rounded-full font-semibold text-base shadow-xl shadow-[#25D366]/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-[#25D366]/30 hover:bg-[#20BA5C]"
+            trackingName="chile_article_inline_cta"
           >
-            <WhatsAppIcon className="w-5 h-5" />
             Consultar por WhatsApp
-          </a>
+          </WhatsAppCTAButton>
         </div>
       </section>
     </article>
@@ -469,15 +467,12 @@ function CTASection() {
           Si el dolor en el talón, codo, hombro o cadera te impide hacer lo que amas, podemos ayudarte. Las ondas de choque han devuelto la movilidad y calidad de vida a miles de pacientes que ya habían perdido la esperanza.
         </p>
         <div className="flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a
+          <WhatsAppCTAButton
             href="https://wa.me/50687337942?text=Hola!%20Tengo%20dolor%20cr%C3%B3nico%20y%20quiero%20saber%20si%20las%20ondas%20de%20choque%20pueden%20ayudarme."
-            target="_blank"
-            rel="noopener noreferrer"
-            className="group inline-flex items-center justify-center gap-2.5 h-14 px-8 bg-[#25D366] text-white rounded-full font-semibold text-base shadow-xl shadow-[#25D366]/25 transition-all duration-300 hover:-translate-y-1 hover:shadow-2xl hover:shadow-[#25D366]/30 hover:bg-[#20BA5C]"
+            trackingName="chile_article_bottom_cta"
           >
-            <WhatsAppIcon className="w-5 h-5" />
             Quiero dejar de sentir dolor
-          </a>
+          </WhatsAppCTAButton>
           <Link
             href="/servicios-especializados"
             className="group inline-flex items-center justify-center gap-2.5 h-14 px-8 bg-white/10 backdrop-blur-sm border border-white/20 text-white rounded-full font-semibold text-base transition-all duration-300 hover:-translate-y-1 hover:bg-white/20"

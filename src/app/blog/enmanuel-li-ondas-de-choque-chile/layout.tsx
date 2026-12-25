@@ -6,17 +6,19 @@ const heroImage = '/images/emma-personalbrand/chile/chile-1.webp';
 const publishDate = '2026-12-24';
 
 export const metadata: Metadata = {
-  title: 'Fisioterapeuta Costarricense Imparte Capacitación en Ondas de Choque en Chile | Physical Care',
+  title: 'Ondas de Choque Costa Rica | Instructor Internacional STORZ MEDICAL | Physical Care',
   description:
-    'El MSc. Enmanuel Li Torres fue invitado a Chile como instructor experto para impartir capacitación en ondas de choque STORZ MEDICAL. Conoce cómo su expertise internacional beneficia a pacientes en Costa Rica.',
+    '¿Dolor en el talón, codo u hombro que no mejora? El MSc. Enmanuel Li Torres, instructor internacional de STORZ MEDICAL, ofrece tratamiento con ondas de choque en San José. +506 8733-7942. Resultados desde la primera sesión.',
   keywords: [
-    // Primary - Ondas de Choque Costa Rica
+    // Primary - Ondas de Choque Costa Rica (High Intent)
     'ondas de choque costa rica',
     'ondas de choque san jose',
     'ondas de choque focales costa rica',
     'ondas de choque radiales costa rica',
     'shockwave therapy costa rica',
     'terapia ondas de choque',
+    'tratamiento ondas de choque precio',
+    'donde hacen ondas de choque en costa rica',
     // Terapia Física Costa Rica
     'terapia fisica costa rica',
     'terapia fisica san jose',
@@ -24,37 +26,62 @@ export const metadata: Metadata = {
     'fisioterapia costa rica',
     'fisioterapeuta costa rica',
     'centro de terapia fisica costa rica',
+    'mejor clinica fisioterapia san jose',
     // STORZ MEDICAL
     'storz medical costa rica',
     'storz medical ondas de choque',
     'capacitacion storz medical',
     'certificacion ondas de choque',
-    // Tratamientos específicos
+    'magnetolith emtt costa rica',
+    // Condiciones específicas (Long-tail AEO)
     'fascitis plantar tratamiento costa rica',
+    'fascitis plantar ondas de choque',
     'tendinitis tratamiento ondas de choque',
     'epicondilitis ondas de choque',
+    'codo de tenista tratamiento costa rica',
     'tendinitis aquiles tratamiento',
     'calcificaciones hombro ondas de choque',
+    'dolor de talon tratamiento',
+    'espolon calcaneo ondas de choque',
+    'tendinitis manguito rotador tratamiento',
+    'bursitis cadera tratamiento',
+    // Preguntas frecuentes (Voice Search AEO)
+    'que son las ondas de choque',
+    'como funcionan las ondas de choque',
+    'ondas de choque duelen',
+    'cuantas sesiones ondas de choque necesito',
+    'ondas de choque sirven para fascitis plantar',
     // Rehabilitación deportiva
     'rehabilitacion deportiva costa rica',
     'fisioterapia deportiva costa rica',
     'tratamiento lesiones deportivas costa rica',
+    'fisioterapia para deportistas',
     // Chile y capacitación internacional
     'capacitacion fisioterapia chile',
     'ondas de choque santiago chile',
     'fisioterapeuta capacitador internacional',
     'capacitacion internacional fisioterapia',
-    // Profesional
+    'instructor ondas de choque latinoamerica',
+    // Profesional (E-E-A-T)
     'enmanuel li torres fisioterapeuta',
     'physical care fisioterapia',
     'mejor fisioterapeuta costa rica',
     'clinica fisioterapia san pedro',
-    // English keywords
+    'fisioterapeuta especialista ondas de choque',
+    // English keywords (Expats & Medical Tourism)
     'physical therapy costa rica',
     'shockwave therapy san jose',
     'sports rehabilitation costa rica',
     'physical therapist costa rica',
     'international shockwave training',
+    'best physical therapy san jose',
+    'plantar fasciitis treatment costa rica',
+    'tennis elbow shockwave costa rica',
+    // Ubicación Local SEO
+    'fisioterapia montes de oca',
+    'terapia fisica curridabat',
+    'ondas de choque escazu',
+    'fisioterapia cerca de mi san jose',
   ],
   authors: [
     {
@@ -70,9 +97,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Fisioterapeuta Costarricense Imparte Capacitación en Ondas de Choque en Chile',
+    title: 'Ondas de Choque Costa Rica | Instructor Internacional STORZ MEDICAL',
     description:
-      'El MSc. Enmanuel Li Torres fue invitado a Chile como instructor experto en ondas de choque STORZ MEDICAL. Conoce cómo su expertise internacional beneficia a pacientes en Costa Rica.',
+      '¿Dolor crónico que no mejora? El MSc. Enmanuel Li Torres, instructor internacional de STORZ MEDICAL, ofrece tratamiento con ondas de choque en San José. Llama al +506 8733-7942.',
     url: articleUrl,
     siteName: 'Physical Care Fisioterapia',
     locale: 'es_CR',
@@ -92,9 +119,9 @@ export const metadata: Metadata = {
   },
   twitter: {
     card: 'summary_large_image',
-    title: 'Instructor Experto en Ondas de Choque - Capacitación en Chile',
+    title: 'Ondas de Choque Costa Rica | Tratamiento Dolor Crónico',
     description:
-      'El MSc. Enmanuel Li Torres fue invitado como instructor experto a Chile para impartir capacitación en ondas de choque. Expertise de clase mundial en Costa Rica.',
+      '¿Fascitis plantar, tendinitis o dolor crónico? El MSc. Enmanuel Li Torres, instructor internacional STORZ MEDICAL, puede ayudarte. +506 8733-7942',
     images: [`${baseUrl}${heroImage}`],
     creator: '@physicalcarecr',
   },
@@ -409,10 +436,10 @@ const faqSchema = {
     },
     {
       '@type': 'Question',
-      name: '¿Por qué el MSc. Enmanuel Li Torres viajó a Chile para capacitarse?',
+      name: '¿Por qué el MSc. Enmanuel Li Torres fue invitado a Chile?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'El MSc. Enmanuel Li Torres viajó a Chile para recibir capacitación avanzada en ondas de choque focales y radiales de STORZ MEDICAL. Chile es un centro importante de formación en Latinoamérica para estas tecnologías. Esta capacitación le permite aplicar los protocolos más actualizados y técnicas de vanguardia en Costa Rica.',
+        text: 'El MSc. Enmanuel Li Torres fue invitado a Chile como instructor experto certificado por STORZ MEDICAL para impartir capacitación avanzada en ondas de choque focales y radiales. Su experiencia de más de 15 años y su rol como capacitador internacional lo posicionan como referente en Latinoamérica. Ha capacitado profesionales en Argentina, Colombia y Chile.',
       },
     },
     {
@@ -420,7 +447,7 @@ const faqSchema = {
       name: '¿Cuántas sesiones de ondas de choque necesito?',
       acceptedAnswer: {
         '@type': 'Answer',
-        text: 'Generalmente se requieren entre 3 y 6 sesiones de ondas de choque, con una semana de intervalo entre cada sesión. El número exacto depende de la condición a tratar, su severidad y la respuesta individual. Durante la evaluación inicial, el fisioterapeuta establece un plan personalizado con objetivos claros.',
+        text: 'El número de sesiones varía según cada paciente y su condición específica. Durante el diagnóstico inicial, evaluamos tu caso y te damos un aproximado de cuántas sesiones podrías necesitar. Cada persona responde diferente al tratamiento, por eso es importante la evaluación personalizada antes de definir un plan.',
       },
     },
     {
@@ -533,6 +560,110 @@ const videoSchema = {
   publisher: organizationSchema,
 };
 
+// HowTo schema for AEO - explains the treatment process
+const howToSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'HowTo',
+  '@id': `${articleUrl}#howto`,
+  name: 'Cómo funciona el tratamiento con ondas de choque',
+  description: 'Proceso paso a paso del tratamiento con ondas de choque en Physical Care Fisioterapia Costa Rica',
+  totalTime: 'PT30M',
+  estimatedCost: {
+    '@type': 'MonetaryAmount',
+    currency: 'CRC',
+    value: 'Consultar',
+  },
+  supply: [
+    {
+      '@type': 'HowToSupply',
+      name: 'Equipo STORZ MEDICAL de ondas de choque focales y radiales',
+    },
+  ],
+  tool: [
+    {
+      '@type': 'HowToTool',
+      name: 'Aplicador de ondas de choque focales',
+    },
+    {
+      '@type': 'HowToTool',
+      name: 'Aplicador de ondas de choque radiales',
+    },
+    {
+      '@type': 'HowToTool',
+      name: 'Gel conductor',
+    },
+  ],
+  step: [
+    {
+      '@type': 'HowToStep',
+      position: 1,
+      name: 'Evaluación inicial',
+      text: 'El fisioterapeuta evalúa tu condición, historial médico y determina si eres candidato para ondas de choque. Se identifican los puntos de dolor y se establece un plan de tratamiento personalizado.',
+      url: `${articleUrl}#evaluacion`,
+    },
+    {
+      '@type': 'HowToStep',
+      position: 2,
+      name: 'Preparación del área',
+      text: 'Se aplica gel conductor en la zona a tratar para facilitar la transmisión de las ondas de choque al tejido.',
+      url: `${articleUrl}#preparacion`,
+    },
+    {
+      '@type': 'HowToStep',
+      position: 3,
+      name: 'Aplicación de ondas de choque',
+      text: 'El fisioterapeuta aplica las ondas de choque focales o radiales según tu condición. La intensidad se ajusta según tu tolerancia. La sesión dura aproximadamente 15-20 minutos.',
+      url: `${articleUrl}#aplicacion`,
+    },
+    {
+      '@type': 'HowToStep',
+      position: 4,
+      name: 'Seguimiento y sesiones posteriores',
+      text: 'Se programan las siguientes sesiones según tu respuesta al tratamiento. La cantidad de sesiones se determina en la evaluación inicial según cada caso.',
+      url: `${articleUrl}#seguimiento`,
+    },
+  ],
+  performer: personSchema,
+};
+
+// Service schema for local SEO
+const serviceSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'MedicalProcedure',
+  '@id': `${baseUrl}/servicios/ondas-de-choque#service`,
+  name: 'Tratamiento con Ondas de Choque en Costa Rica',
+  alternateName: ['Shockwave Therapy Costa Rica', 'Terapia de Ondas de Choque San José'],
+  description: 'Tratamiento profesional con ondas de choque focales y radiales STORZ MEDICAL para fascitis plantar, tendinitis, epicondilitis y dolor crónico en San Pedro, San José, Costa Rica.',
+  procedureType: 'NoninvasiveProcedure',
+  bodyLocation: ['Talón', 'Hombro', 'Codo', 'Cadera', 'Rodilla', 'Espalda'],
+  preparation: 'No requiere preparación especial. Se recomienda ropa cómoda y llegar 10 minutos antes de la cita.',
+  followup: 'Se programan sesiones de seguimiento según la respuesta individual al tratamiento.',
+  howPerformed: 'Se aplican pulsos acústicos de alta energía directamente sobre el área afectada usando equipos STORZ MEDICAL certificados.',
+  status: 'EventScheduled',
+  provider: organizationSchema,
+};
+
+// Enhanced Speakable schema for voice search and AI assistants
+const speakableSchema = {
+  '@context': 'https://schema.org',
+  '@type': 'WebPage',
+  '@id': `${articleUrl}#speakable`,
+  speakable: {
+    '@type': 'SpeakableSpecification',
+    cssSelector: [
+      'article h1',
+      'article h2',
+      '[data-speakable="true"]',
+      '.faq-answer',
+    ],
+    xpath: [
+      '/html/body//article//h1',
+      '/html/body//article//h2',
+      '/html/body//article//p[1]',
+    ],
+  },
+};
+
 // Combine all schemas into a single JSON-LD graph for better performance
 const combinedSchema = {
   '@context': 'https://schema.org',
@@ -544,6 +675,9 @@ const combinedSchema = {
     faqSchema,
     medicalWebPageSchema,
     videoSchema,
+    howToSchema,
+    serviceSchema,
+    speakableSchema,
   ],
 };
 
