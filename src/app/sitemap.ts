@@ -177,6 +177,16 @@ export default function sitemap(): MetadataRoute.Sitemap {
     },
     // Blog articles
     {
+      url: `${baseUrl}/blog/enmanuel-li-ondas-de-choque-chile`,
+      lastModified: new Date('2026-12-24'),
+      changeFrequency: 'monthly',
+      priority: 0.9,
+      images: [
+        `${baseUrl}/images/emma-personalbrand/chile/chile-1.webp`,
+        `${baseUrl}/images/emma-personalbrand/chile/chile-2.webp`,
+      ],
+    },
+    {
       url: `${baseUrl}/blog/physical-care-argentina-capacitacion-instituciones-deportivas`,
       lastModified: new Date('2026-11-13'),
       changeFrequency: 'monthly',

@@ -81,7 +81,7 @@ export default function Header() {
             <motion.div
               initial={false}
               animate={{ opacity: 1, y: 0 }}
-              className="hidden items-center justify-center gap-10 lg:flex"
+              className="hidden items-center justify-center gap-4 xl:gap-6 2xl:gap-8 lg:flex"
             >
               {navItems.map((item) => (
                 <Link

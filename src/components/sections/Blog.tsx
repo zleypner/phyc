@@ -9,6 +9,18 @@ import { ArrowRight, Play, Video, X, FileText, Clock } from 'lucide-react';
 // Blog articles data
 const blogArticles = [
   {
+    id: 'a3',
+    slug: 'enmanuel-li-ondas-de-choque-chile',
+    title: 'Fisioterapeuta costarricense imparte capacitación en ondas de choque en Chile',
+    description:
+      'El MSc. Enmanuel Li Torres fue invitado a Chile como instructor experto para impartir capacitación en ondas de choque STORZ MEDICAL a profesionales de la salud.',
+    image: '/images/emma-personalbrand/chile/chile-1.webp',
+    category: 'Instructor Internacional',
+    author: 'MSc. Enmanuel Li Torres',
+    date: '24 de diciembre de 2026',
+    readingTime: '8 min',
+  },
+  {
     id: 'a2',
     slug: 'physical-care-argentina-capacitacion-instituciones-deportivas',
     title: 'Fisioterapeuta costarricense capacita a River Plate, San Lorenzo y Comité Olímpico Argentino',
@@ -121,6 +133,8 @@ const categoryColors: Record<string, string> = {
   'Tratamientos': 'bg-[#8DC741]/15 text-[#6B9930]',
   'Investigacion y Fisioterapia': 'bg-[#1E88A8]/15 text-[#1E88A8]',
   'Capacitación Internacional': 'bg-[#1E88A8]/15 text-[#1E88A8]',
+  'Certificación Internacional': 'bg-[#1E88A8]/15 text-[#1E88A8]',
+  'Instructor Internacional': 'bg-[#8DC741]/15 text-[#6B9930]',
   'Capacitador Internacional': 'bg-[#8DC741]/15 text-[#6B9930]',
 };
 
